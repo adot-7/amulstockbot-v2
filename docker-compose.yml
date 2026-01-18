@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  watcher:
+    build: .
+    container_name: amul-stock-bot
+    volumes:
+      - ./data:/app/data
+    environment:
+      INTERVAL: "60"
+      DATABASE_PATH: "/app/data/state_and_history.db"
+      NTFY_TOPIC: "amulstockbot-qwerty"
+    restart: unless-stopped
