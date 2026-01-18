@@ -1,8 +1,8 @@
-# Restock Watcher
+# Amul Stock Bot (V2)
 
 A containerized restock monitoring service.
 
-This project polls an external API on a fixed interval, keeps persistent state in SQLite, and sends notifications **only on real stock transitions** (out → in) and (in → out). It’s designed as a long-running service with explicit configuration, clear separation of concerns, and predictable behavior under restarts and failures.
+This project polls the external API of Amul's online store on a fixed interval, keeps persistent state in SQLite, and sends notifications **only on real stock transitions** (out → in) and (in → out). It’s designed as a long-running service with explicit configuration, clear separation of concerns, and predictable behavior under restarts and failures.
 
 This is a **system rewrite** of an earlier prototype. The focus here is correctness, operability, and discipline rather than speed or cleverness.
 
